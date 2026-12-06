@@ -1,0 +1,19 @@
+{{ define "main" }}
+  <h1>{{ .Site.Title }}</h1>
+  <p>
+    <a href="https://github.com/martimvct">GitHub</a> &middot;
+    <a href="https://www.linkedin.com/in/martim-vicente/">LinkedIn</a> &middot;
+    <a href="mailto:martimvct@gmail.com">Email</a> &middot;
+    <a href="/cv.pdf">CV</a> &middot;
+    <a href="/about/">About</a>
+  </p>
+  <hr>
+  <table class="posts">
+    {{ range where .Site.RegularPages "Section" "post" }}
+    <tr>
+      <td class="meta">{{ .Date.Format "2006-01-02" }}</td>
+      <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+    </tr>
+    {{ end }}
+  </table>
+{{ end }}
