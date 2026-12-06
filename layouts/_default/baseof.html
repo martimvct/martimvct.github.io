@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
+  <style>
+    body {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #1b1d21;
+      color: #e6e6e6;
+    }
+    a { color: #7aa2f7; text-decoration: underline; }
+    a:visited { color: #9d7cd8; }
+    hr { border: 0; border-top: 1px solid #444; margin: 20px 0; }
+    .meta { color: #999; font-style: italic; }
+    table.posts { border-collapse: collapse; }
+    table.posts td { padding: 4px 24px 4px 0; vertical-align: top; }
+    pre { background: #141619; padding: 12px; overflow-x: auto; border: 1px solid #333; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  {{ block "main" . }}{{ end }}
+</body>
+</html>

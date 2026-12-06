@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <p><a href="/">&larr; {{ .Site.Title }}</a></p>
+  <h1>{{ .Title }}</h1>
+  {{ if not .Date.IsZero }}<p class="meta">{{ .Date.Format "2006-01-02" }}</p>{{ end }}
+  <hr>
+  {{ .Content }}
+{{ end }}
