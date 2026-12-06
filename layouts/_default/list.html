@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <p><a href="/">&larr; {{ .Site.Title }}</a></p>
+  <h1>{{ .Title }}</h1>
+  <hr>
+  <table class="posts">
+    {{ range .Pages }}
+    <tr>
+      <td class="meta">{{ .Date.Format "2006-01-02" }}</td>
+      <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+    </tr>
+    {{ end }}
+  </table>
+{{ end }}
