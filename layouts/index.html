@@ -4,9 +4,9 @@
     <a href="https://github.com/martimvct">GitHub</a> &middot;
     <a href="https://www.linkedin.com/in/martim-vicente/">LinkedIn</a> &middot;
     <a href="mailto:martimvct@gmail.com">Email</a> &middot;
-    <a href="/cv.pdf">CV</a> &middot;
-    <a href="/about/">About</a>
+    <a href="/cv.pdf">CV</a>
   </p>
+  {{ .Content }}
   <hr>
   <table class="posts">
     {{ range where .Site.RegularPages "Section" "post" }}
