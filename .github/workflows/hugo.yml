@@ -35,9 +35,11 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Download Latest CV
+        env:
+          GH_TOKEN: ${{ secrets.CV_READ_PAT }}
         run: |
           mkdir -p static
-          curl -fL "https://github.com/martimvct/cv/releases/download/latest/mv-cv.pdf" -o static/cv.pdf
+          gh release download latest --repo martimvct/mv-cv --pattern "mv-cv.pdf" --output static/cv.pdf
 
       - name: Setup Pages
         id: pages
